@@ -1,0 +1,15 @@
+name: cashcoach-tools
+type: remote
+meta:
+  category: finance
+  tags:
+    - finance
+    - calculators
+    - remote
+about:
+  title: Cash Coach AI Free Financial Calculators
+  description: Compare mortgage, affordability, savings and debt payoff scenarios without connecting financial accounts.
+  icon: https://www.google.com/s2/favicons?domain=cashcoach.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://tools-mcp.cashcoach.ai/mcp
